@@ -98,7 +98,7 @@ Mật khẩu không có trong repo và tài liệu. Mật khẩu tài khoản we
 | `02_Cau_hinh_Ma_nguon/ma_nguon` | 7 file trong repo: congty.sql, nginx-default.conf, index.html, nhanvien.php, deploy-db.sh, deploy-web.sh, .gitattributes |
 | `02_Cau_hinh_Ma_nguon/cau_hinh` | Cấu hình thật lấy từ web-srv và db-srv: netplan, Nginx, MySQL bind-address, UFW, crontab, quyền MySQL, phiên bản |
 | `02_Cau_hinh_Ma_nguon/cong_cu_do` | Tệp lệnh đo: do_ab.bat, chay_3lan.bat, chay_ram.bat |
-| `02_Cau_hinh_Ma_nguon/huong_dan` | Tài liệu hướng dẫn kỹ thuật do nhóm tự biên soạn |
+| `02_Cau_hinh_Ma_nguon/huong_dan` | Huong_dan_dung_he_thong_Nhom09.docx: hướng dẫn dựng và chạy lại hệ thống từng bước |
 | `03_Kiem_thu_Video` | Bảng 12 kiểm thử, ảnh và log theo mã S, dữ liệu đo gốc (`DuLieuDo`), video demo `Video_demo_Nhom09.mp4` |
 | `04_Ca_nhan` | Mỗi thành viên một thư mục: báo cáo cá nhân và minh chứng riêng |
 | `05_README` | File này |
